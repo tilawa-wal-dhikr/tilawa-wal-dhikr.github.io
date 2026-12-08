@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تلاوة والذكر</title>
+<meta name="description" content="تلاوة والذكر — رفيقك لطمأنينة">
+<meta property="og:title" content="تلاوة والذكر">
+<meta property="og:description" content="رفيقك لطمأنينة">
+<meta property="og:image" content="icon.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon.png">
+<style>
+  :root{
+    --navy:#0b2438; --navy-deep:#051420; --gold:#ebcb8b; --gold-dim:#c4a66e;
+    --cream:#f6f1e4;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; min-height:100vh; color:var(--cream);
+    font-family:"Tajawal","Segoe UI",Tahoma,Arial,sans-serif;
+    background:radial-gradient(120% 70% at 50% 0%, #16374f 0%, var(--navy) 45%, var(--navy-deep) 100%);
+    display:flex; flex-direction:column; align-items:center;
+    padding:36px 20px 44px; text-align:center;
+  }
+  .icon{
+    width:132px; height:132px; border-radius:31px; display:block;
+    box-shadow:0 18px 40px rgba(0,0,0,.45); border:1px solid rgba(235,203,139,.35);
+  }
+  h1{
+    font-size:40px; line-height:1.25; margin:26px 0 6px; color:var(--gold);
+    font-weight:700; letter-spacing:0;
+  }
+  .slogan{font-size:21px; margin:0; color:var(--cream); opacity:.95}
+  .rule{
+    width:210px; height:1px; margin:22px auto 0;
+    background:linear-gradient(90deg,transparent,var(--gold-dim),transparent);
+  }
+  .btn{
+    display:inline-block; margin-top:26px; padding:18px 46px; border-radius:16px;
+    background:linear-gradient(180deg,#f4dca6,var(--gold)); color:#0b2438;
+    font-size:23px; font-weight:700; text-decoration:none;
+    box-shadow:0 12px 28px rgba(0,0,0,.4); border:1px solid #f7e6bd;
+  }
+  .btn:active{transform:translateY(1px)}
+  .meta{margin-top:14px; font-size:14px; color:rgba(246,241,228,.72)}
+  .phone{
+    margin-top:34px; width:min(320px,86vw); border-radius:34px; overflow:hidden;
+    border:10px solid #070e16; box-shadow:0 24px 60px rgba(0,0,0,.55);
+  }
+  .phone img{display:block; width:100%; height:auto}
+  .source{
+    margin:34px auto 0; max-width:520px; font-size:12.5px; line-height:1.9;
+    color:rgba(246,241,228,.5);
+  }
+</style>
+</head>
+<body>
+  <img class="icon" src="icon.png" alt="أيقونة تطبيق تلاوة والذكر">
+  <h1>تلاوة والذكر</h1>
+  <p class="slogan">رفيقك لطمأنينة</p>
+  <div class="rule"></div>
+
+  <a class="btn" href="releases/latest/download/tilawa-wal-dhikr.apk">حمّل التطبيق</a>
+  <div class="meta">الإصدار ٠.١١.٠ &middot; ١٣٠ ميجابايت &middot; أندرويد</div>
+
+  <div class="phone"><img src="screen.png" alt="صفحة من المصحف داخل التطبيق"></div>
+
+  <p class="source">
+    صفحات مصحف المدينة النبوية (١٤٤١هـ، رواية حفص) — مجمع الملك فهد لطباعة المصحف الشريف.
+  </p>
+</body>
+</html>
