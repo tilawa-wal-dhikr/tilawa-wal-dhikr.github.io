@@ -24,26 +24,29 @@
     padding:36px 20px 44px; text-align:center;
   }
   .icon{
-    width:132px; height:132px; border-radius:31px; display:block;
+    width:112px; height:112px; border-radius:26px; display:block;
     box-shadow:0 18px 40px rgba(0,0,0,.45); border:1px solid rgba(235,203,139,.35);
   }
   h1{
-    font-size:40px; line-height:1.25; margin:26px 0 6px; color:var(--gold);
+    font-size:36px; line-height:1.25; margin:20px 0 6px; color:var(--gold);
     font-weight:700; letter-spacing:0;
   }
   .slogan{font-size:21px; margin:0; color:var(--cream); opacity:.95}
   .rule{
-    width:210px; height:1px; margin:22px auto 0;
+    width:210px; height:1px; margin:16px auto 0;
     background:linear-gradient(90deg,transparent,var(--gold-dim),transparent);
   }
   .btn{
-    display:inline-block; margin-top:26px; padding:18px 46px; border-radius:16px;
-    background:linear-gradient(180deg,#f4dca6,var(--gold)); color:#0b2438;
-    font-size:23px; font-weight:700; text-decoration:none;
-    box-shadow:0 12px 28px rgba(0,0,0,.4); border:1px solid #f7e6bd;
+    display:block; width:min(440px,92vw); margin:26px auto 0; padding:22px 20px;
+    border-radius:18px; background:linear-gradient(180deg,#f7e3b4,var(--gold));
+    color:#0b2438; font-size:27px; font-weight:700; text-decoration:none;
+    box-shadow:0 14px 34px rgba(0,0,0,.45); border:2px solid #fdf0cd;
+    animation:pulse 2.4s ease-in-out infinite;
   }
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.02)}}
   .btn:active{transform:translateY(1px)}
   .meta{margin-top:14px; font-size:14px; color:rgba(246,241,228,.72)}
+  .hint{margin-top:10px; font-size:14.5px; line-height:1.8; color:rgba(246,241,228,.62); max-width:420px}
   .phone{
     margin-top:34px; width:min(320px,86vw); border-radius:34px; overflow:hidden;
     border:10px solid #070e16; box-shadow:0 24px 60px rgba(0,0,0,.55);
@@ -62,7 +65,8 @@
   <div class="rule"></div>
 
   <a class="btn" href="https://github.com/tilawa-wal-dhikr/tilawa-wal-dhikr.github.io/releases/latest/download/tilawa-wal-dhikr.apk">حمّل التطبيق</a>
-  <div class="meta">الإصدار ٠.١١.٠ &middot; ١٣٠ ميجابايت &middot; أندرويد</div>
+  <div class="meta">الإصدار ٠.١١.١ &middot; ١٣٠ ميجابايت &middot; أندرويد</div>
+  <div class="hint">دوس على الزرار والملف بينزل على طول. بعد التحميل افتحه واسمح بالتثبيت.</div>
 
   <div class="phone"><img src="screen.png" alt="صفحة من المصحف داخل التطبيق"></div>
 
